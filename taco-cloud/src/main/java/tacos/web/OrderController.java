@@ -63,7 +63,7 @@ public String orderForm(
     order.setUser(user);
     orderRepo.save(order);
 
-    log.info("Order submitted: {}", order);
+    log.debug("Order submitted: {}", order);
     sessionStatus.setComplete();
 
     return "redirect:/";
