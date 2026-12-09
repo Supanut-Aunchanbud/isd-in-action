@@ -856,3 +856,188 @@ Caused by: org.hibernate.NonUniqueResultException: Query did not return a unique
 2026-12-03T13:32:19.882+07:00  INFO 17272 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-12-03T13:32:19.885+07:00  INFO 17272 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
 2026-12-03T13:32:19.888+07:00  INFO 17272 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+2026-12-09T15:38:02.881+07:00  INFO 30024 --- [main] tacos.data.IngredientRepositoryTests     : Starting IngredientRepositoryTests using Java 25.0.5 with PID 30024 (started by aunch in C:\Users\aunch\GitWork\isd-in-action\taco-cloud)
+2026-12-09T15:38:02.892+07:00  INFO 30024 --- [main] tacos.data.IngredientRepositoryTests     : No active profile set, falling back to 1 default profile: "default"
+2026-12-09T15:38:04.051+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-09T15:38:04.119+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 55 ms. Found 4 JPA repository interfaces.
+2026-12-09T15:38:04.814+07:00  INFO 30024 --- [main] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-09T15:38:05.110+07:00  INFO 30024 --- [main] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn0: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-09T15:38:05.112+07:00  INFO 30024 --- [main] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-09T15:38:05.155+07:00  INFO 30024 --- [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-09T15:38:05.244+07:00  INFO 30024 --- [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-09T15:38:05.875+07:00  INFO 30024 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-09T15:38:05.983+07:00  INFO 30024 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:tacocloud]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TACOCLOUD/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-09T15:38:07.136+07:00  INFO 30024 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-09T15:38:07.202+07:00  INFO 30024 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:07.303+07:00  INFO 30024 --- [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-09T15:38:07.689+07:00  WARN 30024 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-09T15:38:07.962+07:00  INFO 30024 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-09T15:38:08.928+07:00  INFO 30024 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-09T15:38:09.003+07:00  INFO 30024 --- [main] tacos.data.IngredientRepositoryTests     : Started IngredientRepositoryTests in 6.709 seconds (process running for 8.506)
+2026-12-09T15:38:09.622+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.data.OrderRepositoryTests]: OrderRepositoryTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:09.667+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.data.OrderRepositoryTests
+2026-12-09T15:38:09.674+07:00  INFO 30024 --- [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2026-12-09T15:38:09.710+07:00  INFO 30024 --- [main] tacos.data.OrderRepositoryTests          : Starting OrderRepositoryTests using Java 25.0.5 with PID 30024 (started by aunch in C:\Users\aunch\GitWork\isd-in-action\taco-cloud)
+2026-12-09T15:38:09.711+07:00  INFO 30024 --- [main] tacos.data.OrderRepositoryTests          : No active profile set, falling back to 1 default profile: "default"
+2026-12-09T15:38:09.826+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-09T15:38:09.845+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 4 JPA repository interfaces.
+2026-12-09T15:38:09.860+07:00  INFO 30024 --- [main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-09T15:38:09.881+07:00  INFO 30024 --- [main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:9a5bfd61-9ca9-46c6-8e1c-24d8665fc5cf;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-09T15:38:09.901+07:00  INFO 30024 --- [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-09T15:38:09.927+07:00  INFO 30024 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-09T15:38:09.930+07:00  INFO 30024 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:9a5bfd61-9ca9-46c6-8e1c-24d8665fc5cf]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: 9A5BFD61-9CA9-46C6-8E1C-24D8665FC5CF/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-09T15:38:10.037+07:00  INFO 30024 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-09T15:38:10.074+07:00  INFO 30024 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:10.131+07:00  INFO 30024 --- [main] tacos.data.OrderRepositoryTests          : Started OrderRepositoryTests in 0.458 seconds (process running for 9.633)
+2026-12-09T15:38:10.281+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.DesignAndOrderTacosBrowserTest]: DesignAndOrderTacosBrowserTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:10.297+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.DesignAndOrderTacosBrowserTest
+2026-12-09T15:38:10.903+07:00  INFO 30024 --- [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2026-12-09T15:38:10.932+07:00  INFO 30024 --- [main] tacos.DesignAndOrderTacosBrowserTest     : Starting DesignAndOrderTacosBrowserTest using Java 25.0.5 with PID 30024 (started by aunch in C:\Users\aunch\GitWork\isd-in-action\taco-cloud)
+2026-12-09T15:38:10.932+07:00  INFO 30024 --- [main] tacos.DesignAndOrderTacosBrowserTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-09T15:38:11.274+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-09T15:38:11.297+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 4 JPA repository interfaces.
+2026-12-09T15:38:11.606+07:00  INFO 30024 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-09T15:38:11.625+07:00  INFO 30024 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-09T15:38:11.626+07:00  INFO 30024 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-09T15:38:11.723+07:00  INFO 30024 --- [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 788 ms
+2026-12-09T15:38:11.835+07:00  INFO 30024 --- [main] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-09T15:38:11.837+07:00  INFO 30024 --- [main] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn32: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-09T15:38:11.838+07:00  INFO 30024 --- [main] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-09T15:38:11.841+07:00  INFO 30024 --- [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-09T15:38:11.870+07:00  INFO 30024 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-09T15:38:11.873+07:00  INFO 30024 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:tacocloud]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TACOCLOUD/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-09T15:38:11.987+07:00  INFO 30024 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-09T15:38:12.018+07:00  INFO 30024 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:12.089+07:00  WARN 30024 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-09T15:38:12.117+07:00  INFO 30024 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-09T15:38:12.283+07:00  INFO 30024 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-09T15:38:12.320+07:00  INFO 30024 --- [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 50924 (http) with context path '/'
+2026-12-09T15:38:12.323+07:00  INFO 30024 --- [main] tacos.DesignAndOrderTacosBrowserTest     : Started DesignAndOrderTacosBrowserTest in 1.42 seconds (process running for 11.826)
+2026-12-09T15:38:12.612+07:00  INFO 30024 --- [http-nio-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-09T15:38:12.613+07:00  INFO 30024 --- [http-nio-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-09T15:38:12.614+07:00  INFO 30024 --- [http-nio-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-09T15:38:13.898+07:00  INFO 30024 --- [http-nio-auto-1-exec-10] tacos.web.DesignTacoController           : Taco submitted: Taco(id=null, name=Basic Taco, createdAt=Wed Dec 09 15:38:13 GMT+07:00 2026, ingredients=[Ingredient(id=FLTO, name=Flour Tortilla, type=WRAP, price=1.50), Ingredient(id=GRBF, name=Ground Beef, type=PROTEIN, price=2.50), Ingredient(id=CHED, name=Cheddar, type=CHEESE, price=1.00), Ingredient(id=TMTO, name=Diced Tomatoes, type=VEGGIES, price=0.75), Ingredient(id=SLSA, name=Salsa, type=SAUCE, price=0.50)])
+2026-12-09T15:38:13.906+07:00  INFO 30024 --- [http-nio-auto-1-exec-1] tacos.web.CartController                 : Viewing cart with 1 tacos
+2026-12-09T15:38:14.339+07:00  INFO 30024 --- [http-nio-auto-1-exec-10] tacos.web.DesignTacoController           : Taco submitted: Taco(id=null, name=Basic Taco, createdAt=Wed Dec 09 15:38:14 GMT+07:00 2026, ingredients=[Ingredient(id=FLTO, name=Flour Tortilla, type=WRAP, price=1.50), Ingredient(id=GRBF, name=Ground Beef, type=PROTEIN, price=2.50), Ingredient(id=CHED, name=Cheddar, type=CHEESE, price=1.00), Ingredient(id=TMTO, name=Diced Tomatoes, type=VEGGIES, price=0.75), Ingredient(id=SLSA, name=Salsa, type=SAUCE, price=0.50)])
+2026-12-09T15:38:14.345+07:00  INFO 30024 --- [http-nio-auto-1-exec-1] tacos.web.CartController                 : Viewing cart with 1 tacos
+2026-12-09T15:38:14.416+07:00  INFO 30024 --- [http-nio-auto-1-exec-5] tacos.web.DesignTacoController           : Taco submitted: Taco(id=null, name=Another Taco, createdAt=Wed Dec 09 15:38:14 GMT+07:00 2026, ingredients=[Ingredient(id=COTO, name=Corn Tortilla, type=WRAP, price=1.50), Ingredient(id=CARN, name=Carnitas, type=PROTEIN, price=2.75), Ingredient(id=JACK, name=Monterrey Jack, type=CHEESE, price=1.00), Ingredient(id=LETC, name=Lettuce, type=VEGGIES, price=0.50), Ingredient(id=SRCR, name=Sour Cream, type=SAUCE, price=0.75)])
+2026-12-09T15:38:14.420+07:00  INFO 30024 --- [http-nio-auto-1-exec-6] tacos.web.CartController                 : Viewing cart with 2 tacos
+2026-12-09T15:38:14.747+07:00  INFO 30024 --- [http-nio-auto-1-exec-3] tacos.web.DesignTacoController           : Taco submitted: Taco(id=null, name=Basic Taco, createdAt=Wed Dec 09 15:38:14 GMT+07:00 2026, ingredients=[Ingredient(id=FLTO, name=Flour Tortilla, type=WRAP, price=1.50), Ingredient(id=GRBF, name=Ground Beef, type=PROTEIN, price=2.50), Ingredient(id=CHED, name=Cheddar, type=CHEESE, price=1.00), Ingredient(id=TMTO, name=Diced Tomatoes, type=VEGGIES, price=0.75), Ingredient(id=SLSA, name=Salsa, type=SAUCE, price=0.50)])
+2026-12-09T15:38:14.751+07:00  INFO 30024 --- [http-nio-auto-1-exec-4] tacos.web.CartController                 : Viewing cart with 1 tacos
+2026-12-09T15:38:14.851+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.DesignTacoControllerTest]: DesignTacoControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:14.870+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.DesignTacoControllerTest
+2026-12-09T15:38:14.875+07:00  INFO 30024 --- [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2026-12-09T15:38:14.899+07:00  INFO 30024 --- [main] tacos.DesignTacoControllerTest           : Starting DesignTacoControllerTest using Java 25.0.5 with PID 30024 (started by aunch in C:\Users\aunch\GitWork\isd-in-action\taco-cloud)
+2026-12-09T15:38:14.900+07:00  INFO 30024 --- [main] tacos.DesignTacoControllerTest           : No active profile set, falling back to 1 default profile: "default"
+2026-12-09T15:38:15.363+07:00  INFO 30024 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-09T15:38:15.423+07:00  INFO 30024 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-09T15:38:15.424+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-09T15:38:15.425+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-09T15:38:15.438+07:00  INFO 30024 --- [main] tacos.DesignTacoControllerTest           : Started DesignTacoControllerTest in 0.563 seconds (process running for 14.94)
+2026-12-09T15:38:15.515+07:00  INFO 30024 --- [main] tacos.web.DesignTacoController           : Taco submitted: Taco(id=null, name=Test Taco, createdAt=Wed Dec 09 15:38:15 GMT+07:00 2026, ingredients=[Ingredient(id=FLTO, name=Flour Tortilla, type=WRAP, price=0.5), Ingredient(id=GRBF, name=Ground Beef, type=PROTEIN, price=1.5), Ingredient(id=CHED, name=Cheddar, type=CHEESE, price=0.75)])
+2026-12-09T15:38:15.606+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.HomeControllerTest]: HomeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:15.618+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.HomeControllerTest
+2026-12-09T15:38:15.622+07:00  INFO 30024 --- [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2026-12-09T15:38:15.660+07:00  INFO 30024 --- [main] tacos.HomeControllerTest                 : Starting HomeControllerTest using Java 25.0.5 with PID 30024 (started by aunch in C:\Users\aunch\GitWork\isd-in-action\taco-cloud)
+2026-12-09T15:38:15.661+07:00  INFO 30024 --- [main] tacos.HomeControllerTest                 : No active profile set, falling back to 1 default profile: "default"
+2026-12-09T15:38:15.823+07:00  INFO 30024 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-09T15:38:15.864+07:00  INFO 30024 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-09T15:38:15.865+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-09T15:38:15.866+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-09T15:38:15.871+07:00  INFO 30024 --- [main] tacos.HomeControllerTest                 : Started HomeControllerTest in 0.249 seconds (process running for 15.373)
+2026-12-09T15:38:15.919+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.HomePageBrowserTest]: HomePageBrowserTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:15.921+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.HomePageBrowserTest
+2026-12-09T15:38:15.960+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.security.SecurityFlowTest]: SecurityFlowTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:15.981+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.security.SecurityFlowTest
+2026-12-09T15:38:15.984+07:00  INFO 30024 --- [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2026-12-09T15:38:16.004+07:00  INFO 30024 --- [main] tacos.security.SecurityFlowTest          : Starting SecurityFlowTest using Java 25.0.5 with PID 30024 (started by aunch in C:\Users\aunch\GitWork\isd-in-action\taco-cloud)
+2026-12-09T15:38:16.005+07:00  INFO 30024 --- [main] tacos.security.SecurityFlowTest          : No active profile set, falling back to 1 default profile: "default"
+2026-12-09T15:38:16.241+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-09T15:38:16.260+07:00  INFO 30024 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 4 JPA repository interfaces.
+2026-12-09T15:38:16.353+07:00  INFO 30024 --- [main] com.zaxxer.hikari.HikariDataSource       : tacocloud - Starting...
+2026-12-09T15:38:16.355+07:00  INFO 30024 --- [main] com.zaxxer.hikari.pool.HikariPool        : tacocloud - Added connection conn42: url=jdbc:h2:mem:tacocloud user=SA
+2026-12-09T15:38:16.356+07:00  INFO 30024 --- [main] com.zaxxer.hikari.HikariDataSource       : tacocloud - Start completed.
+2026-12-09T15:38:16.358+07:00  INFO 30024 --- [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-09T15:38:16.388+07:00  INFO 30024 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-09T15:38:16.392+07:00  INFO 30024 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:tacocloud]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TACOCLOUD/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-09T15:38:16.490+07:00  INFO 30024 --- [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-09T15:38:16.509+07:00  INFO 30024 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:16.565+07:00  WARN 30024 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-09T15:38:16.586+07:00  INFO 30024 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-09T15:38:16.710+07:00  INFO 30024 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-09T15:38:16.711+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-09T15:38:16.713+07:00  INFO 30024 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-09T15:38:16.717+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 6 ms
+2026-12-09T15:38:16.746+07:00  INFO 30024 --- [main] tacos.security.SecurityFlowTest          : Started SecurityFlowTest in 0.762 seconds (process running for 16.249)
+2026-12-09T15:38:17.038+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.TacoCloudApplicationTests]: TacoCloudApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:17.040+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.TacoCloudApplicationTests
+2026-12-09T15:38:17.049+07:00  INFO 30024 --- [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [tacos.web.CartControllerTest]: CartControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-09T15:38:17.074+07:00  INFO 30024 --- [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration tacos.TacoCloudApplication for test class tacos.web.CartControllerTest
+2026-12-09T15:38:17.079+07:00  INFO 30024 --- [main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+2026-12-09T15:38:17.105+07:00  INFO 30024 --- [main] tacos.web.CartControllerTest             : Starting CartControllerTest using Java 25.0.5 with PID 30024 (started by aunch in C:\Users\aunch\GitWork\isd-in-action\taco-cloud)
+2026-12-09T15:38:17.105+07:00  INFO 30024 --- [main] tacos.web.CartControllerTest             : No active profile set, falling back to 1 default profile: "default"
+2026-12-09T15:38:17.301+07:00  INFO 30024 --- [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-12-09T15:38:17.361+07:00  INFO 30024 --- [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-09T15:38:17.362+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-09T15:38:17.363+07:00  INFO 30024 --- [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-09T15:38:17.370+07:00  INFO 30024 --- [main] tacos.web.CartControllerTest             : Started CartControllerTest in 0.291 seconds (process running for 16.872)
+2026-12-09T15:38:17.387+07:00  INFO 30024 --- [main] tacos.web.CartController                 : Removed taco at index 99. Remaining: 2
+2026-12-09T15:38:17.412+07:00  INFO 30024 --- [main] tacos.web.CartController                 : Removed taco at index 0. Remaining: 1
+2026-12-09T15:38:17.481+07:00  INFO 30024 --- [main] tacos.web.CartController                 : Viewing cart with 0 tacos
+2026-12-09T15:38:17.546+07:00  INFO 30024 --- [main] tacos.web.CartController                 : Viewing cart with 2 tacos
+2026-12-09T15:38:17.589+07:00  INFO 30024 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:17.596+07:00  INFO 30024 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
+2026-12-09T15:38:17.599+07:00  INFO 30024 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+2026-12-09T15:38:17.600+07:00  INFO 30024 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:17.605+07:00  INFO 30024 --- [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-09T15:38:17.613+07:00  INFO 30024 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-09T15:38:17.616+07:00  INFO 30024 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:17.617+07:00  INFO 30024 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
+2026-12-09T15:38:17.618+07:00  INFO 30024 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
+2026-12-09T15:38:17.628+07:00  INFO 30024 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-09T15:38:17.629+07:00  INFO 30024 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown initiated...
+2026-12-09T15:38:17.630+07:00  INFO 30024 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : tacocloud - Shutdown completed.
