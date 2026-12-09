@@ -16,7 +16,6 @@ import jakarta.persistence.OneToMany;
 import jakarta.validation.constraints.Digits;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
-import jakarta.persistence.ManyToOne;
 
 import org.hibernate.validator.constraints.CreditCardNumber;
 
@@ -32,10 +31,7 @@ public class TacoOrder implements Serializable {
   @GeneratedValue(strategy = GenerationType.AUTO)
   private Long id;
 
-  private Date placedAt = new Date();
-  
-  @ManyToOne
-  private User user;
+  private Date placedAt = new Date();  
 
   @ManyToOne
   private User user;

@@ -1,17 +1,4 @@
 package tacos;
-<<<<<<< HEAD
-import java.util.Arrays;
-import java.util.Collection;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Table;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import org.springframework.security.core.GrantedAuthority;
-import org.springframework.security.core.authority.
-                                          SimpleGrantedAuthority;
-import org.springframework.security.core.userdetails.UserDetails;
-=======
 
 import java.util.Arrays;
 import java.util.Collection;
@@ -26,7 +13,6 @@ import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
->>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 import lombok.AccessLevel;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -35,26 +21,16 @@ import lombok.RequiredArgsConstructor;
 @Entity
 @Table(name = "users")
 @Data
-<<<<<<< HEAD
-@NoArgsConstructor(access=AccessLevel.PRIVATE, force=true)
-=======
 @NoArgsConstructor(access = AccessLevel.PRIVATE, force = true)
->>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 @RequiredArgsConstructor
 public class User implements UserDetails {
 
   private static final long serialVersionUID = 1L;
 
   @Id
-<<<<<<< HEAD
-  @GeneratedValue(strategy=GenerationType.AUTO)
-  private Long id;
-  
-=======
   @GeneratedValue(strategy = GenerationType.AUTO)
   private Long id;
 
->>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   private final String username;
   private final String password;
   private final String fullname;
@@ -63,38 +39,12 @@ public class User implements UserDetails {
   private final String state;
   private final String zip;
   private final String phoneNumber;
-<<<<<<< HEAD
-  
-=======
-
->>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
   @Override
   public Collection<? extends GrantedAuthority> getAuthorities() {
     return Arrays.asList(new SimpleGrantedAuthority("ROLE_USER"));
   }
 
   @Override
-<<<<<<< HEAD
-  public boolean isAccountNonExpired() {
-    return true;
-  }
-
-  @Override
-  public boolean isAccountNonLocked() {
-    return true;
-  }
-
-  @Override
-  public boolean isCredentialsNonExpired() {
-    return true;
-  }
-
-  @Override
-  public boolean isEnabled() {
-    return true;
-  }
-
-=======
   public boolean isAccountNonExpired() { return true; }
 
   @Override
@@ -105,5 +55,4 @@ public class User implements UserDetails {
 
   @Override
   public boolean isEnabled() { return true; }
->>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 }
