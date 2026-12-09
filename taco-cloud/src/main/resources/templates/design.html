@@ -11,10 +11,17 @@
     <img th:src="@{/images/TacoCloud.png}"/>
 
     <form method="POST" th:action="@{/logout}" id="logoutForm">
+<<<<<<< HEAD
         <input type="submit" value="Logout"/> 
     </form>
 
     <form method="POST" th:object="${taco}" th:action="@{/design}" id="tacoForm">
+=======
+      <input type="submit" value="Logout"/>
+    </form>
+
+    <form th:method="POST" th:object="${taco}" th:action="@{/design}" id="tacoForm">
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
 
     <span class="validationError"
           th:if="${#fields.hasErrors('ingredients')}"

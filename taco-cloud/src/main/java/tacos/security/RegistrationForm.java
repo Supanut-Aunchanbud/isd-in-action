@@ -7,6 +7,7 @@ import tacos.User;
 @Data
 public class RegistrationForm {
 
+<<<<<<< HEAD
     private String username;
     private String password;
     private String fullname;
@@ -28,3 +29,26 @@ public class RegistrationForm {
             phone);
     }
 }
+=======
+  private String username;
+  private String password;
+  private String fullname;
+  private String street;
+  private String city;
+  private String state;
+  private String zip;
+  private String phone;
+
+  public User toUser(PasswordEncoder passwordEncoder) {
+    return new User(
+        username,
+        passwordEncoder.encode(password),
+        fullname,
+        street,
+        city,
+        state,
+        zip,
+        phone);
+  }
+}
+>>>>>>> 94e30ba0403af0ee104f951c7bfd8731a85ee655
