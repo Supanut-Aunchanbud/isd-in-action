@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.DeleteMapping;
 
 import tacos.Taco;
 import tacos.data.TacoRepository;
@@ -41,10 +42,15 @@ public class TacoController {
     return tacoRepo.save(taco);
   }
 
-
   @GetMapping("/{id}")
   public Optional<Taco> tacoById(@PathVariable("id") Long id) {
     return tacoRepo.findById(id);
+  }
+
+  @DeleteMapping("/{id}")
+  @ResponseStatus(HttpStatus.NO_CONTENT)
+  public void deleteOrder(@PathVariable("id") Long id) {
+    tacoRepo.deleteById(id);
   }
 
   /*
